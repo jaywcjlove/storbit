@@ -38,7 +38,7 @@ Storbit 是一款 macOS 菜单栏工具，用来随时查看磁盘容量。菜�
 - 可在控制中心添加 Storbit 控件，查看当前磁盘占用
 
 <!--idoc:config:
-title: Storbit
+title: Storbit 
 keywords: 磁盘,容量,菜单栏,存储,空间不足,推出,控制中心,Storbit
 description: 在菜单栏查看磁盘容量，列出已挂载磁盘，并在剩余空间不足时提醒。
 -->
