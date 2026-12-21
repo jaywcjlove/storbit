@@ -9,6 +9,11 @@
     <a href="./docs/CHANGELOG.md">Changelog</a> •
     <a target="_blank" href="https://x.com/jaywcjlove">𝕏</a>
   </p>
+  <p>
+    <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit for macOS">
+      <img alt="Download Storbit from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
+    </a>
+  </p>
 </div>
 
 ![Storbit 1](./assets/screenshots-1.jpg)
