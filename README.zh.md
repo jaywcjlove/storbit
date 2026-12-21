@@ -13,6 +13,8 @@
 
 ![Storbit 1](./assets/screenshots-1.jpg)
 
+![Storbit 2](./assets/screenshots-2.jpg)
+
 Storbit 是一款 macOS 菜单栏工具，用来随时查看磁盘容量。菜单栏会显示一块磁盘的图标、进度和数值，不必打开访达也能知道它用了多少。
 
 点击菜单栏图标即可列出所有已挂载磁盘。你可以打开磁盘、把它固定到菜单栏，或推出外置盘和网络盘。剩余空间低于你设定的阈值时，进度条变红，Storbit 会提醒一次。
