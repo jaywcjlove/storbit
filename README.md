@@ -13,12 +13,6 @@
 
 ![Storbit 1](./assets/screenshots-1.jpg)
 
-![Storbit 2](./assets/screenshots-2.jpg)
-
-![Storbit 3](./assets/screenshots-3.jpg)
-
-![Storbit 4](./assets/screenshots-4.jpg)
-
 Storbit is a macOS menu bar utility that keeps disk capacity in view. The menu bar shows one disk’s icon, progress, and value, so you can see how full it is without opening Finder.
 
 Click the menu bar item to list every mounted disk. Open a volume, pin it to the menu bar, or eject an external or network disk. When free space falls below the line you choose, the bar turns red and Storbit notifies you once.
